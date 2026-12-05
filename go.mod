@@ -3,7 +3,7 @@ module github.com/allisonmahmood/nt
 go 1.25.0
 
 require (
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/charmbracelet/huh v1.0.0
 	github.com/rogpeppe/go-internal v1.16.0
 	github.com/spf13/cobra v1.10.2
